@@ -1,0 +1,6 @@
+{
+  "name": "Lamborghini Experience",
+  "description": "An immersive digital showroom and configurator for Lamborghini vehicles, styled after the official Lamborghini design language.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
